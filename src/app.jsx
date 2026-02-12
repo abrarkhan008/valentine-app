@@ -59,7 +59,7 @@ export default function ValentineProposal() {
 
           <div className="bg-gradient-to-r from-pink-100 to-red-100 rounded-2xl p-4 sm:p-6 shadow-inner mb-6">
             <p className="text-lg font-medium">From: Ayub 💐</p>
-            <p className="text-lg font-medium">To: Laeba Erum 🌹</p>
+            <p className="text-lg font-medium">To: Laeba iram 🌹</p>
           </div>
 
           <p className="text-base sm:text-lg italic text-gray-600">
@@ -89,19 +89,17 @@ export default function ValentineProposal() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-pink-300 via-red-300 to-rose-400 flex items-center justify-center px-4 py-6 relative overflow-hidden">
       <div className="bg-white/95 backdrop-blur-sm rounded-3xl shadow-2xl p-6 sm:p-10 max-w-md w-full text-center relative z-10 border-4 border-red-300">
-       <img
-  src="https://cdn.pixabay.com/photo/2017/01/31/13/14/teddy-bear-2026536_1280.png"
-  alt="Cute Teddy Bear"
-  className="w-24 h-24 sm:w-32 sm:h-32 mx-auto rounded-full border-4 border-pink-400 shadow-lg mb-4 object-cover bg-pink-50 p-2"
-/>
-
-
+        <img
+          src="./logo.png"
+          alt="Logo"
+          className="w-24 h-24 sm:w-32 sm:h-32 mx-auto rounded-full border-4 border-pink-400 shadow-lg mb-4 object-cover bg-pink-50 p-2"
+        />
         <h1 className="text-2xl sm:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-red-600 mb-3">
           Will You Be My Valentine? 💖
         </h1>
 
         <p className="text-gray-600 mb-6 text-base sm:text-lg">
-          I have a question for you, Laeba Erum... 💕
+          I have a question for you, Laeba iram... 💕
         </p>
 
         <div className="relative h-40">
