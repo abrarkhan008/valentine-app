@@ -54,12 +54,12 @@ export default function ValentineProposal() {
           />
 
           <p className="text-xl sm:text-2xl font-semibold text-red-500 mb-4">
-            I Love You Always ❤️ — Madam Ji
+            I Love You Always ❤️ — Gussa ek nako ho please
           </p>
 
           <div className="bg-gradient-to-r from-pink-100 to-red-100 rounded-2xl p-4 sm:p-6 shadow-inner mb-6">
             <p className="text-lg font-medium">From: Abrar khan 💐</p>
-            <p className="text-lg font-medium">To: Madiha 🌹</p>
+            <p className="text-lg font-medium">To: Muskan ali 🌹</p>
           </div>
 
           <p className="text-base sm:text-lg italic text-gray-600">
@@ -99,7 +99,7 @@ export default function ValentineProposal() {
         </h1>
 
         <p className="text-gray-600 mb-6 text-base sm:text-lg">
-          I have a question for you, Madiha ji... 💕
+          I have a question for you, Muskan ali ji ... 💕
         </p>
 
         <div className="relative h-40">
